@@ -1,5 +1,8 @@
 # procaptcha-pow
 
+(many updates have occured since last time this repository was updated)<br>
+(so doesn't work now)
+
 Proof-of-concept for the captcha provided by https://prosopo.io/.
 
 All this project does is:
